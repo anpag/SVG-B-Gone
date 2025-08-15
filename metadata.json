@@ -1,0 +1,5 @@
+{
+  "name": "SVG to PNG Converter",
+  "description": "A client-side tool to convert SVG code into a downloadable PNG image. Paste your SVG markup, preview it, and instantly convert and download it as a high-quality PNG file.",
+  "requestFramePermissions": []
+}
