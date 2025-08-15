@@ -1,6 +1,7 @@
-<div align="center">
-<img width="1200" height="475" alt="GHBanner" src="https://github.com/user-attachments/assets/0aa67016-6eaf-458a-adb2-6e31a0763ed6" />
-</div>
+After spending what felt like a geological epoch trying to convert an SVG to a PNG on my Mac, I descended into a spiral of despair. 😩 I scoured Google, begged forums, and even considered learning ancient command-line sorcery like ImageMagick, but my laptop just laughed. Defeated and on the brink of throwing my computer out the window, I turned to my last hope: Gemini. I pleaded, "Oh wise AI, build me an app!" And just like that, SVG-B-Gone was born.
+
+This app is for anyone who's ever screamed at their screen trying to do one simple thing. No terminal, no weird dependencies, no tears. Just upload your SVG, click a button, and poof—it's a PNG. You're welcome. 
+
 
 # Run and deploy your AI Studio app
 
